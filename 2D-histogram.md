@@ -26,7 +26,7 @@ x | y
 `plt.hist2d(df['x'], df['y'], bins=50)` the actual line of code that plots the histogram. If you changed the column name earlier (i.e. changed `x` and `y` to something else, change it here too!)
 
 If you need the histogram to be more or less detailed change the number following `bins`. For example:
-`bins = 10 `| `bins = 50`| `bins=100`
+`bins = 10 `| `bins = 50`| `bins = 100`
 ------------ | ------------- | -------------
 ![](https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram_bin_10.png)| ![](https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram.png)| ![](https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram_bin_100.png)
 
