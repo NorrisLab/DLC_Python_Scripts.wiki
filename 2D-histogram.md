@@ -2,6 +2,8 @@
 
  <img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram.png" width="500">
 
+Code in reference: 
+
 ###### Basic imports:
 
 `import pandas as pd`
