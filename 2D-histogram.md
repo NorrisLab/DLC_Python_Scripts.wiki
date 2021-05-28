@@ -1,8 +1,8 @@
 # How to generate a 2D histogram from a CSV file
+### Code in reference: [link to code](https://github.com/NorrisLab/DLC_Python_Scripts/blob/2a5c7781b4feb1235ac9a48b8f4ed0ab66f9158d/2d_hist_from_xy_csv.py)
+   <img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram.png" width="500">
 
- <img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram.png" width="500">
 
-Code in reference: 
 
 ###### Basic imports:
 
@@ -24,6 +24,11 @@ x | y
 359 | 275
 
 `plt.hist2d(df['x'], df['y'], bins=50)` the actual line of code that plots the histogram. If you changed the column name earlier (i.e. changed `x` and `y` to something else, change it here too!)
+
+If you need the histogram to be more or less detailed change the number following `bins`. For example:
+`bins = 10 `| `bins = 50`| `bins=100`
+------------ | ------------- | -------------
+357 | 244 | 244
 
 `plt.title("2D histogram from CSV file")` the title can be changed
 `plt.show()` will display the plot
