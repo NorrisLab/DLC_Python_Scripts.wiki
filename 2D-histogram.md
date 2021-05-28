@@ -28,7 +28,7 @@ x | y
 If you need the histogram to be more or less detailed change the number following `bins`. For example:
 `bins = 10 `| `bins = 50`| `bins=100`
 ------------ | ------------- | -------------
-357 | 244 | 244
+![](https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram_bin_10.png)| ![](https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram.png)| ![](https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram_bin_100.png)
 
 `plt.title("2D histogram from CSV file")` the title can be changed
 `plt.show()` will display the plot
