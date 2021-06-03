@@ -1,4 +1,4 @@
-# Welcome to the DLC_Python_Scripts wiki!
+# Welcome to the DLC Python Scripts wiki!
 
 There are a **host** of different scripts that could be useful during DLC analysis so I've compiled them here :)
 
