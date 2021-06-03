@@ -43,7 +43,7 @@ Change the `fps` to reflect what videos were recorded in. Change the `DLCscorer`
         This function will save the generated plot in a 600dpi image. By default the images are saved as jpgs but this can be
         changed to a variety of different formats.
 
-Note: You can change the ".jpg" to whatever image quality you would desire. You can change the `dpi` value to increase clarity of image.
+Note: You can change the ".jpg" to whatever image format you would desire (ex: png, eps, etc). You can change the `dpi` value to increase clarity of image.
 ```
 def format_graph(graph_title):
  
@@ -56,6 +56,63 @@ def format_graph(graph_title):
     plt.title(graph_title, fontsize=12)
     plt.savefig(graph_title+".jpg", dpi=600)
     plt.show()   
+```
+
+<br>
+
+##### Heatmap and Path plotting function
+
+    Parameters
+    ----------
+    video : STRING
+        The inital part of the video PRIOR to the DLC_resnet part, this serves as a unique identifier when multiple videos are
+        used from the same scorer.
+    body_part : STRING
+        A string that references the body part that you would like to annotate. This **MUST** be one of the body parts that was
+        analyzed using DLC. Ex: head, tailbase, etc. Be cognizant of how this was typed in the config.yaml file.
+    color : STRING
+        A string that references a color. This can be fully written out in a word or the Hex code can be provided.
+    plot_title : STRING
+        Title prefix for the plots that will be generated. For the Tracing plots it will be the name of the plot followed by the
+        words "Path Tracing". In the case of the heatmap this will name of the plots will be followed by "Heatmap".
+    
+    Returns
+    -------
+    None.
+        2 plots will be generated. One for the heatmap and the other for the path tracing.
+
+```
+def heatmap(video, body_part, color, plot_title):
+    
+    dataname = str(Path(video).stem) + DLCscorer + 'filtered.h5'
+    # print(dataname) ##this can be uncommented to print the full dataname to get an idea of what's going on
+
+    Dataframe = pd.read_hdf(os.path.join(dataname), errors='ignore')
+    
+    bpt = body_part
+    x_y_cord_df = pd.DataFrame()
+    x_y_cord_df['x'] = Dataframe[DLCscorer][bpt]['x'].values
+    x_y_cord_df['y'] = Dataframe[DLCscorer][bpt]['y'].values
+    # print(x_y_cord_df)
+    plt.plot(x_y_cord_df['x'], x_y_cord_df['y'], color=color)
+    format_graph(plot_title+" Path Tracing")
+    plt.show()
+
+
+    plt.hist2d(x_y_cord_df['x'], x_y_cord_df['y'], bins=35)
+    
+
+    cb1=plt.colorbar(orientation="vertical")
+    cb1.set_ticks([])
+      
+    
+    # plt.clim(0, fps) #limit for colorbar
+    # sfmt=ticker.ScalarFormatter(useMathText=True) #makes the label look more "math like"
+    # cb1=plt.colorbar(orientation="vertical",format=sfmt) #vertical orientation with scientific number formatting
+    # cb1.set_label(r'$number of frames$') 
+    
+    format_graph(plot_title+" Heatmap")
+    plt.show()
 ```
 
 
