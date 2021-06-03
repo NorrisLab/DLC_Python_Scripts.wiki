@@ -2,7 +2,7 @@
 ### Code in reference: [link to code](https://github.com/NorrisLab/DLC_Python_Scripts/blob/0f371de141b44dee0bc4a97d9294eeb820fb682e/path_heatmap.py)
 
 
-<img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/TopDown%20Test%20Animal%20Path%20Tracing.jpg" width="450"> <img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/TopDown%20Test%20Animal%20Heatmap%5Bsimple%20scale%5D.jpg" width="450">
+<img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/TopDown%20Test%20Animal%20Path%20Tracing.jpg" width="400"> <img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/TopDown%20Test%20Animal%20Heatmap%5Bsimple%20scale%5D.jpg" width="400">
 
 <br>
 
