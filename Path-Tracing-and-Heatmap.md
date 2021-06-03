@@ -61,6 +61,7 @@ def format_graph(graph_title):
 <br>
 
 ##### Heatmap and Path plotting function
+Example of calling function: `heatmap(video='TopDown_TestMouse_Top Down', body_part='head', color='#7ca338', plot_title='TopDown Test Animal')`
 
     Parameters
     ----------
@@ -80,6 +81,8 @@ def format_graph(graph_title):
     -------
     None.
         2 plots will be generated. One for the heatmap and the other for the path tracing.
+
+
 
 ```
 def heatmap(video, body_part, color, plot_title):
@@ -115,7 +118,9 @@ def heatmap(video, body_part, color, plot_title):
     plt.show()
 ```
 
+
 `dataname = str(Path(video).stem) + DLCscorer + 'filtered.h5'` this will generate the whole stem of the video based on the `video` and `DLCscorer` that was specified.
+
 
 `Dataframe = pd.read_hdf(os.path.join(dataname), errors='ignore')` will loading output of DLC by reading the H5 file and storing it into `DataFrame`. You could also replace `read_hdf` with `read_csv` to read from a CSV file instead. I mainly worked with H5 files since they were smaller and less cumbersome to deal with.
 
@@ -133,9 +138,12 @@ This part of code plots the path tracing based on the x and y coordinate values 
     plt.show()
 ```
 
-`plt.hist2d(x_y_cord_df['x'], x_y_cord_df['y'], bins=35)` this part of the code plots a heatmap based on where the `body_part` was located during analysis. You shouldn't need to change anything else in this code _except_ for the `bin` number. Refer to the <simple heatmap>[https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Simple-2D-histogram] code for more detail on what changing the `bin` number does.
 
-these two lines will plot a vertical colorbar that is empty, which is the default:
+
+`plt.hist2d(x_y_cord_df['x'], x_y_cord_df['y'], bins=35)` this part of the code plots a heatmap based on where the `body_part` was located during analysis. You shouldn't need to change anything else in this code _except_ for the `bin` number. Refer to the [simple heatmap](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Simple-2D-histogram) code for more detail on what changing the `bin` number does.
+
+
+These two lines will plot a vertical colorbar that is empty, which is the default:
 ```
     cb1=plt.colorbar(orientation="vertical")
     cb1.set_ticks([])
