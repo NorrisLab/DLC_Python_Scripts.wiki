@@ -23,7 +23,11 @@ import matplotlib.pyplot as plt
 import matplotlib.ticker as ticker
 ```
 
-Change the `fps` to reflect what videos were recorded in. Change the `DLCscorer` to reflect what is in the generated file.
+<div class="text-blue mb-2">
+  .text-blue on white
+</div>
+
+the `fps` to reflect what videos were recorded in. Change the `DLCscorer` to reflect what is in the generated file.
 
 <br>
 
