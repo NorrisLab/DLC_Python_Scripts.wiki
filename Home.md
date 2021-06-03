@@ -3,7 +3,7 @@
 There are a **host** of different scripts that could be useful during DLC analysis so I've compiled them here :)
 
 #### What are you trying to create?
-- [Simple 2D Histogram](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/2D-histogram)
+- [Simple 2D Histogram](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Simple-2D-histogram)
  <img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram.png" width="500">
 
 - [Pathway and Heatmap](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/heatmap)
