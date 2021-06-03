@@ -1,5 +1,7 @@
 # How to generate a 2D histogram from a CSV file
 ### Code in reference: [link to code](https://github.com/NorrisLab/DLC_Python_Scripts/blob/2a5c7781b4feb1235ac9a48b8f4ed0ab66f9158d/2d_hist_from_xy_csv.py)
+_Note that this is a simple 2D histogram and not the histogram generated from a deeplabcut file which can be found [here](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Path-Tracing-and-Heatmap)_
+
    <img src="https://github.com/NorrisLab/DLC_Python_Scripts/blob/main/sample_2d_histogram.png" width="500">
 
 
