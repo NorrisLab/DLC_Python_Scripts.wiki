@@ -1,2 +1,2 @@
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----[2D Histogram](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Simple-2D-histogram)------ | ------[Path Tracing Heatmap](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Path-Tracing-and-Heatmap)------ | ------[Velocity](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Velocity-Calculation)------
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-----[2D Histogram](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Simple-2D-histogram)------ | ------[Path Tracing Heatmap](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Path-Tracing-and-Heatmap)------ | ------[Velocity](https://github.com/NorrisLab/DLC_Python_Scripts/wiki/Velocity-Calculation)------
